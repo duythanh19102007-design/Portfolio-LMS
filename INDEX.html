@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio của [Họ Tên Của Bạn]</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+    <!-- Icon Font Awesome cho các biểu tượng (nếu cần) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header - Thanh điều hướng -->
+    <header class="main-header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-star"></i> <!-- Biểu tượng ngôi sao -->
+                <span>Anh Tú</span> <!-- Thay bằng tên của bạn -->
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#about">ABOUT</a></li>
+                    <li><a href="#projects">PROJECTS</a></li>
+                    <li><a href="#summary">SUMMARY</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Phần Trang chủ / Hero Section -->
+    <section class="hero-section">
+        <div class="container hero-content">
+            <h1 class="portfolio-title">PORTFOLIO</h1>
+            <div class="name-container">
+                <span class="first-name">Họ Tên</span>
+                <img src="placeholder-profile.jpg" alt="Ảnh đại diện của bạn" class="profile-pic">
+                <span class="last-name">của Bạn</span>
+            </div>
+            <div class="student-info">
+                <p>MSV: 2023xxxx</p>
+                <p>TRƯỜNG ĐẠI HỌC ABC - XYZ</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Phần Mục lục (Table of Content) -->
+    <section class="table-of-content-section" id="table-of-content">
+        <div class="container">
+            <h2 class="section-heading">"TABLE <span class="highlight">OF</span> CONTENT"</h2>
+            <div class="content-grid">
+                <a href="#about" class="grid-item">
+                    <div class="icon-box"><i class="fas fa-user"></i></div>
+                    <span>ABOUT ME</span>
+                </a>
+                <a href="#projects" class="grid-item">
+                    <div class="icon-box"><i class="fas fa-briefcase"></i></div>
+                    <span>THE PROJECTS</span>
+                </a>
+                <a href="#summary" class="grid-item">
+                    <div class="icon-box"><i class="fas fa-star"></i></div>
+                    <span>SUMMARY</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Phần GIỚI THIỆU (ABOUT ME) -->
+    <section class="about-me-section" id="about">
+        <div class="container">
+            <h2 class="section-heading">ABOUT ME</h2>
+            <p class="section-subheading">GIỚI THIỆU BẢN THÂN</p>
+
+            <div class="about-info-card">
+                <h3>Lê Đức Anh Tú</h3> <!-- Thay bằng Họ tên của bạn -->
+                <p>MSV: 2023xxxx</p> <!-- Thay bằng MSV của bạn -->
+            </div>
+
+            <div class="about-text-content">
+                <p>Chào mừng thầy/cô đến với Portfolio kỹ thuật số của em. Đây là Portfolio ghi lại hành trình học tập và ứng dụng thực tiễn từ môn học "Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo".</p>
+                <p>Em có niềm đam mê mạnh mẽ với việc tích hợp công nghệ vào quy trình làm việc hằng ngày. Quá trình thực hiện dự án này giúp em định hình rõ hơn phong cách tư duy thiết kế, cách khai thác dữ liệu học thuật, và đặc biệt là làm chủ các mô hình AI một cách có trách nhiệm và hệ thống.</p>
+                <p class="quote">"Thể hiện các kỹ năng số đã học và lưu trữ sản phẩm cá nhân để dễ dàng nghiên cứu, chia sẻ."</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Phần DỰ ÁN (THE PROJECTS) -->
+    <section class="projects-section" id="projects">
+        <div class="container">
+            <h2 class="section-heading">THE PROJECTS</h2>
+            <p class="section-subheading">TỔNG HỢP BÀI TẬP & DỰ ÁN HOÀN THÀNH</p>
+
+            <div class="projects-grid">
+                <!-- Bài 1 -->
+                <div class="project-item">
+                    <img src="project1-thumbnail.jpg" alt="Thumbnail Bài 1">
+                    <h3>Máy tính và các thiết bị ngoại vi</h3>
+                    <p>Trình bày cấu trúc thư mục tối ưu và quy tắc đặt tên tệp, kèm ảnh minh họa thao tác cơ bản.</p>
+                    <a href="project1-details.html" class="detail-link"><i class="fas fa-edit"></i> CHI TIẾT BÀI TẬP</a>
+                </div>
+
+                <!-- Bài 2 -->
+                <div class="project-item">
+                    <img src="project2-thumbnail.jpg" alt="Thumbnail Bài 2">
+                    <h3>Khai thác dữ liệu và thông tin</h3>
+                    <p>Báo cáo học thuật về tìm kiếm và đánh giá nguồn thông tin UMIX Design.</p>
+                    <a href="project2-details.html" class="detail-link"><i class="fas fa-edit"></i> CHI TIẾT BÀI TẬP</a>
+                </div>
+
+                <!-- Bài 3 -->
+                <div class="project-item">
+                    <img src="project3-thumbnail.jpg" alt="Thumbnail Bài 3">
+                    <h3>Tổng quan về Trí tuệ nhân tạo</h3>
+                    <p>So sánh giữa Prompt ban đầu và Prompt cải tiến cùng kết quả đầu ra AI.</p>
+                    <a href="project3-details.html" class="detail-link"><i class="fas fa-edit"></i> CHI TIẾT BÀI TẬP</a>
+                </div>
+
+                <!-- Thêm các bài tập khác tương tự -->
+                <div class="project-item">
+                    <img src="project4-thumbnail.jpg" alt="Thumbnail Bài 4">
+                    <h3>Bài 4: Sử dụng công cụ hợp tác trực tuyến</h3>
+                    <p>Trình bày minh chứng về việc sử dụng công cụ quản lý dự án nhóm và cách thức phối hợp trực tuyến.</p>
+                    <a href="project4-details.html" class="detail-link"><i class="fas fa-edit"></i> CHI TIẾT BÀI TẬP</a>
+                </div>
+
+                <div class="project-item">
+                    <img src="project5-thumbnail.jpg" alt="Thumbnail Bài 5">
+                    <h3>Bài 5: Sử dụng AI hỗ trợ sáng tạo nội dung</h3>
+                    <p>Trình bày sản phẩm nội dung số hoàn thiện (hình ảnh, video hoặc bài viết) được hỗ trợ bởi AI.</p>
+                    <a href="project5-details.html" class="detail-link"><i class="fas fa-edit"></i> CHI TIẾT BÀI TẬP</a>
+                </div>
+
+                <div class="project-item">
+                    <img src="project6-thumbnail.jpg" alt="Thumbnail Bài 6">
+                    <h3>Bài 6: AI có trách nhiệm trong học tập và nghiên cứu</h3>
+                    <p>Trình bày bộ nguyên tắc cá nhân về sử dụng AI có trách nhiệm dựa trên các nghiên cứu thực hiện.</p>
+                    <a href="project6-details.html" class="detail-link"><i class="fas fa-edit"></i> CHI TIẾT BÀI TẬP</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Phần TỔNG KẾT (SUMMARY) -->
+    <section class="summary-section" id="summary">
+        <div class="container">
+            <h2 class="section-heading">SUMMARY</h2>
+            <p class="section-subheading">TRANG TỔNG KẾT</p>
+
+            <div class="summary-content">
+                <div class="text-content">
+                    <p>Dự án Portfolio này không chỉ là bản tổng hợp các bài tập, mà là minh chứng cho sự trưởng thành về tư duy tiếp nhận công nghệ.</p>
+
+                    <h4>Kiến thức quan trọng nhất:</h4>
+                    <p>Hiểu được cách làm việc cộng sinh với Trí tuệ nhân tạo (AI) một cách có trách nhiệm và hiệu quả, đặc biệt trong việc xây dựng các Prompt chất lượng.</p>
+
+                    <h4>Thách thức đã vượt qua:</h4>
+                    <p>Việc hệ thống hóa khối lượng lớn tài nguyên số và thiết kế chúng thành một câu chuyện mạch lạc, có tính thẩm mỹ cao.</p>
+                </div>
+                <div class="download-section">
+                    <div class="download-circle">
+                        <i class="fas fa-download"></i>
+                    </div>
+                    <a href="your-report.pdf" target="_blank" class="download-link">TẢI FILE PDF BÁO CÁO</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nút cuộn lên đầu trang -->
+    <button id="scrollToTopBtn" title="Cuộn lên đầu trang"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>
